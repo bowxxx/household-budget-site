@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KasRumah — Anggaran Keluarga Hartono</title>
+<meta name="description" content="KasRumah: kelola pemasukan, belanja, anggaran, tabungan, dan tagihan keluarga Hartono dalam satu tempat.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a5c3a'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23ffd166' font-family='sans-serif' font-weight='bold'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-text"><strong>KasRumah</strong><small>Anggaran Keluarga Hartono</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Beranda</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/tabungan" data-nav="tabungan">Tabungan</a>
+      <a href="#/tagihan" data-nav="tagihan">Tagihan</a>
+      <a href="#/laporan" data-nav="laporan">Laporan</a>
+    </nav>
+    <div class="month-picker">
+      <label for="monthSelect">Bulan</label>
+      <select id="monthSelect" aria-label="Pilih bulan"></select>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>KasRumah</strong> — catatan keuangan keluarga, tersimpan di peramban Anda (localStorage). Tidak ada data yang dikirim ke mana pun.</p>
+    <p><a href="#/">Beranda</a> · <a href="#/transaksi">Transaksi</a> · <a href="#/anggaran">Anggaran</a> · <a href="#/tabungan">Tabungan</a> · <a href="#/tagihan">Tagihan</a> · <a href="#/laporan">Laporan</a></p>
+    <p class="muted">Data contoh keluarga Hartono, November 2026. Gunakan tombol “Muat ulang data contoh” di Beranda untuk mengembalikan data awal.</p>
+  </div>
+</footer>
+</body>
+</html>
